@@ -1,4 +1,4 @@
-package xyz.qingyuweb.arithmeticoperators;
+package xyz.qingyu.arithmeticoperators;
 
 public class ArithmeticoperatorsDemo1 {
     public static void main(String[] args) {

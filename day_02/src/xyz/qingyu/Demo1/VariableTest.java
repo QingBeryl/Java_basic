@@ -1,4 +1,4 @@
-package xyz.qingyuweb.Demo1;
+package xyz.qingyu.Demo1;
 import java.util.Scanner;
 
 public class VariableTest {

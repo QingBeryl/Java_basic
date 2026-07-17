@@ -1,4 +1,4 @@
-package xyz.qingyuweb.Demo1;
+package xyz.qingyu.Demo1;
 
 public class VariableDemo1{
 	public static void main(String[] args){

@@ -1,4 +1,4 @@
-package xyz.qingyuweb.test;
+package xyz.qingyu.test;
 
 import java.util.Scanner;
 
