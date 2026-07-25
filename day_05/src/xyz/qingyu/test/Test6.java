@@ -15,6 +15,7 @@ public class Test6 {
         for (int i = 0; i < arr.length; i++) {
             if (arr[i]%3==0){
                 count++;
+                System.out.println(arr[i]);
             }
         }
 
