@@ -12,7 +12,7 @@ public class Test18 {
         //定义两个变量存储数字和原始值
         Scanner sc = new Scanner(System.in);
 
-        while (true){
+        while (true) {
             System.out.println("请输入一个整数：");
             int x = sc.nextInt();
             int tep = x;
